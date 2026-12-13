@@ -30,6 +30,8 @@
 - [kosa8](https://kosa8.com) is a commercial runtime that runs AI-agent sandboxes as microVMs on Macs (Virtualization.framework) and Linux (Cloud Hypervisor on KVM), locally or on its hosted cloud, with a Docker-compatible API and checkpoint, rewind and fork of a running VM
 - [Spawnbox](https://github.com/TulipFarm/spawnbox) is a self-hosted, open-source sandbox server for AI agents that runs each sandbox as a Firecracker microVM (or a gVisor container on hosts without KVM), with pause and resume, live forks, per-sandbox network allowlists, and secrets that stay outside the sandbox
 
+- [bead](https://bead.run) is a managed Linux microVM service for AI agents, with an E2B-compatible API, pause and resume that preserve memory, and snapshots and forks
+
 # Posts
 
 - [Kubernetes and Virtual Machines](https://tech.paulcz.net/blog/future-of-kubernetes-is-virtual-machines/)
