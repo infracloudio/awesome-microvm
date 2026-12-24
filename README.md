@@ -13,6 +13,7 @@
 	- [Virtainer guest agent](https://github.com/virtainer/virtainer-guest-agent) is a modern guest agent for x86_64 Linux and Windows virtual machines that speaks the QEMU Guest Agent protocol over vsock
 - [Cocoon](https://github.com/cocoonstack/cocoon) is a lightweight MicroVM engine built on Cloud Hypervisor and Firecracker, with OCI/cloud-image support, snapshots and clones, CNI networking, and a Docker-like CLI
 	- [Cocoon Sandbox](https://github.com/cocoonstack/sandbox) builds fast MicroVM sandboxes for AI agents on top of Cocoon, with warm pools, golden snapshot clones, and vsock-only no-network mode
+- [cowsh](https://github.com/suhaibbinyounis/cowsh) is a Rust microVM engine built directly on Apple Silicon Hypervisor.framework. It boots ARM64 Linux once, freezes memory and GICv3 state, and thaws isolated copy-on-write VMs in milliseconds (about 1.5 ms pooled, 6.9 ms daemonless on M4). Includes five virtio-mmio devices (vsock, blk, net, fs, snd), pure-Rust ext4, domain/IP egress allowlists, a Wayland compositor for running Linux GUI apps on macOS, and an MCP server
 - [Kata Containers](https://github.com/kata-containers/kata-containers)
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) allows running and managing micro VMs
 	- [Deep dive on Firecracker](https://lwn.net/Articles/775736/)
