@@ -29,6 +29,7 @@
 - [Jokku](https://github.com/wes/jokku) is a self-hosted PaaS with Dokku's git push workflow that runs each app instance in its own Firecracker microVM, across a cluster
 - [kosa8](https://kosa8.com) is a commercial runtime that runs AI-agent sandboxes as microVMs on Macs (Virtualization.framework) and Linux (Cloud Hypervisor on KVM), locally or on its hosted cloud, with a Docker-compatible API and checkpoint, rewind and fork of a running VM
 - [Spawnbox](https://github.com/TulipFarm/spawnbox) is a self-hosted, open-source sandbox server for AI agents that runs each sandbox as a Firecracker microVM (or a gVisor container on hosts without KVM), with pause and resume, live forks, per-sandbox network allowlists, and secrets that stay outside the sandbox
+- [Hybridbox](https://github.com/SingularityX-Evolution/hybridbox) is an MIT-licensed self-hosted microVM sandbox platform in Go that pools Linux KVM (Firecracker v1.17.0 with Jailer, seccomp, cgroup v2, per-VM nftables) and Apple Silicon Mac (Lima + Apple Virtualization) machines under one control plane, with default-blocked egress, single-use warm pools, encrypted cross-architecture `/workspace` snapshots, and a stdio MCP server
 
 # Posts
 
