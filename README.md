@@ -19,6 +19,7 @@
 	- [ContainerD managed MicroVMs](https://github.com/firecracker-microvm/firecracker-containerd)
 - [Flintlock](https://github.com/liquidmetal-dev/flintlock) is a streamlined service to manage the lifecycle of micro VMs
 - [go-microvm](https://github.com/stacklok/go-microvm) Go framework for running OCI images as microVMs via [libkrun](https://github.com/containers/libkrun), with embedded runtime, rootfs management, and guest networking
+- [LibreSBX](https://github.com/lirazsiri/libresbx) uses [Microsandbox](https://github.com/superradcompany/microsandbox) to run Linux commands and coding agents in local microVMs on Apple silicon Macs, x64 Windows and Linux.
 - [NixOS microVMs](https://github.com/astro/microvm.nix)
 - [Slim](https://github.com/ottomatica/slim/) allows using Dockerfiles to create micro VMs
 	- [Slim tutorial](https://dev.to/chrisparnin/slim-create-a-micro-vm-from-a-dockerfile-21od)
